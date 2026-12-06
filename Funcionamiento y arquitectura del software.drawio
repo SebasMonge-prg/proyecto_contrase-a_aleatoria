@@ -1,0 +1,317 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="UohffGXy6m7K7fe9vAKa">
+    <mxGraphModel dx="1762" dy="1298" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-6" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="INICIO" vertex="1">
+          <mxGeometry height="80" width="120" x="388" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-8" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&quot;import random&quot;&quot;import string&quot; importamos los módulos random que nos permite trabajar con valores aleatorios y string que nos permite acceder a mayúsculas, minúsculas, números y simbolos" vertex="1">
+          <mxGeometry height="90" width="260" x="318" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-10" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-7" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;rounded=0;strokeWidth=1;" value="Print para imprimir los mensajes de bienvenida y presentación del programa al usuario" vertex="1">
+          <mxGeometry height="70" width="180" x="358" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-12" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3EEFF;" value="Input, para que el usuario ingrese su nombre" vertex="1">
+          <mxGeometry height="60" width="190" x="353" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-14" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-11" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="El programa imprime (print) el mensaje (&quot;Hola!&quot;, nombre, &quot;bienvenido&quot;)" vertex="1">
+          <mxGeometry height="60" width="190" x="353" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-16" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-13" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Con la función &quot;while true&quot; iniciamos un ciclo que permite volver a ingresar la edad mientras sea verdadero&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="220" x="338" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-21" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="448" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-15" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Ocupamos&quot;try&quot; dentro del ciclo de &quot;while true&quot; para que si se ingresa un valor erróneo no se caiga todo el programa y le permita al usuario ingresar un nuevo valor&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="240" x="328" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-33" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-17" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Se agrega la condición if, else y en el programa se lee, si se ingresa un valor menor o igual cero se ejecuta el else (imprime que no puede ingresar números negativos), si se ingresa un valor mayor a cero se ejecuta &quot;break&quot; que cierra el ciclo del while tru y permite continuar con la siguiente instrucción del programa." vertex="1">
+          <mxGeometry height="78" width="480" x="208" y="822" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-23" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-22" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3EEFF;" value="Para que el usuario ingrese su edad y el dato se transforme en dato numérico, se ocupa int(input(&quot;ingrese su edad&quot;))&amp;nbsp;" vertex="1">
+          <mxGeometry height="70" width="240" x="328" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-35" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-32" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="El comando &quot;except&quot; se encuentra dentro de &quot;try&quot;, la función try intenta ejecutar la orden, except captura si se intenta ingresar letras en vez de números y como todo está dentro de &quot;while true&quot; le indica al usuario que deben ser números y que vuelva a intentar" vertex="1">
+          <mxGeometry height="90" width="380" x="258" y="932" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-36" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-22">
+          <mxGeometry relative="1" x="0.0015" as="geometry">
+            <Array as="points">
+              <mxPoint x="168" y="1090" />
+              <mxPoint x="168" y="755" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-38" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-34" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="¿El usuario ingreso correctamente la edad?" vertex="1">
+          <mxGeometry height="80" width="260" x="318" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-43" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-37" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="El programa muestra, (&quot;usted tiene&quot;, edad, &quot;años&quot;)" vertex="1">
+          <mxGeometry height="60" width="220" x="338" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="si" vertex="1">
+          <mxGeometry height="30" width="60" x="432" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="258" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-45" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-42" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Con el comando if, else, ingresamos una condición" vertex="1">
+          <mxGeometry height="60" width="160" x="368" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-47" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-44" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="¿la edad es menor de 18?" vertex="1">
+          <mxGeometry height="90" width="240" x="328" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-49" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-46" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Se imprime &quot;puede continuar&quot;" vertex="1">
+          <mxGeometry height="40" width="120" x="388" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-53" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-52" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-48" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Se desplaza el menú principal iniciando un ciclo de repetición con &quot;while true&quot;" vertex="1">
+          <mxGeometry height="60" width="220" x="338" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="si" vertex="1">
+          <mxGeometry height="30" width="60" x="248" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="432" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-83" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-52" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-52" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Se imprime el menú principal con la función &quot;print&quot; print (&quot;MENÚ PRINCIPAL&quot;)&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; print (&quot;1. Generar contraseña añeatoria&quot;)&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; print (&quot;2. Crear contraseña personalizada&quot;)&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; print (&quot;3. validar una contraseña&quot;)&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; print (&quot;4. mostrar reglas de seguridad&quot;)&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; print (&quot;5. salir del programa&quot;)" vertex="1">
+          <mxGeometry height="100" width="540" x="178" y="1680" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-58" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-56" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-57" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-56" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3EEFF;" value="El usuario ingresa una opción del 1-5 y según eso se activa la función que corresponde&amp;nbsp;" vertex="1">
+          <mxGeometry height="70" width="200" x="382" y="1810" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-62" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-57" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-61" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-89" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-57" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-57" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="¿El usuario ingreso la primera opción?" vertex="1">
+          <mxGeometry height="80" width="200" x="382" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-72" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-59" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-71" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-80" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-59" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-79" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-59" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="¿El usuario ingreso la segunda opción?" vertex="1">
+          <mxGeometry height="100" width="170" x="455" y="2040" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-65" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-61" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-61" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Mediante la condición &quot;while true&quot; iniciamos otro ciclo de repetición" vertex="1">
+          <mxGeometry height="60" width="160" x="152" y="1920" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="si" vertex="1">
+          <mxGeometry height="30" width="60" x="312" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-67" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-64" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-66" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-64" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3EEFF;" value="El usuario debe ingresar la cantidad de caracteres que desea para su contraseña, dentro de la condición &quot;try&quot;&amp;nbsp;" vertex="1">
+          <mxGeometry height="70" width="220" x="122" y="2010" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-69" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-66" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-68" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-66" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Con la condición &quot;if&quot; se solicita que debe tener mínimo o exactamente 8 caracteres, caso contrario &quot;else&quot; se imprime el mensaje &quot;la contraseña debe tener mínimo 8 caracteres&quot;&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="280" x="92" y="2110" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-86" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-68" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-85" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-68" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Cuando el comando &quot;try&quot; intenta realizar la operación y si detecta que el usuario ingreso caracteres alfabéticos, mostrará el mensaje &quot;ingrese solo números&quot; y podrá ingresar otro valor porque se activa la condición &quot;while true&quot;" vertex="1">
+          <mxGeometry height="90" width="280" x="92" y="2220" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="480" y="1990" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-71" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="2170" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="si" vertex="1">
+          <mxGeometry height="30" width="60" x="526" y="2140" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-76" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="625" y="2060" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-82" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-79" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-81" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-116" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-79" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-115" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-79" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="¿El usuario ingreso la tercera opción?" vertex="1">
+          <mxGeometry height="80" width="170" x="710" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-81" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#FFF6E0;strokeColor=#E8C36A;fontColor=#1B1F24;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="735" y="2160" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-87" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-85" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-64">
+          <mxGeometry relative="1" x="-0.2032" as="geometry">
+            <Array as="points">
+              <mxPoint x="388" y="2420" />
+              <mxPoint x="388" y="2045" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-91" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-85" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-90" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-85" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="¿El usuario ingreso un número correcto?" vertex="1">
+          <mxGeometry height="100" width="170" x="147" y="2370" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-88" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="317" y="2390" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-93" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-90" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-90" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="El programa crea 4 variables (mayúscula, minúscula, números, símbolos)mediante las condiciones &quot;random choice&quot; y con los módulos string (ascii_uppercase, ascii_lowercase, digits, punctuation)" vertex="1">
+          <mxGeometry height="110" width="266" x="99" y="2500" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-97" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-92" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-96" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-92" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Creamos la variable (caracteres) que ocuparemos para reunir todos los caracteres disponibles del cual el programa podrá seguir seleccionado valores aleatorios caracteres=string.ascii_letters + string.digits + string.punctuation&amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="273" x="95.5" y="2640" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-99" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-96" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-98" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-96" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Se crea la variable (contraseña) dónde mediante el uso de corchetes para crear una lista se ponen las primeras 4 variables que creamos, para asegurarnos que debe haber al menos 1 de cada una contraseña = [mayusculas, minusculas, numeros, simbolos]" vertex="1">
+          <mxGeometry height="160" width="246.5" x="108.75" y="2790" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-101" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-98" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-100" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-98" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Ocupamos la función &quot;for i in range (longitud -4)&quot; con esta funnción le decimos al programa que repita la operación tantas veces como sea necesaria hasta llegar al número de caracteres que solicita el usuario" vertex="1">
+          <mxGeometry height="110" width="246.5" x="108.75" y="3000" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-103" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-100" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-102" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-100" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Luego el programa mezcla de forma aleatoria todos elementos de la lista que creamos (variable contraseña) mediante la función &quot;random.shuffle(constraseña)&quot;" vertex="1">
+          <mxGeometry height="70" width="266" x="99" y="3150" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-105" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-102" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-104" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-102" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Luego mediante la función &quot;.join()&quot; unimos todos los elementos de la lista y nos da datos string&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="246.5" x="108.75" y="3260" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-110" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-104" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-109" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-104" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="Se genera la contraseña y el programa imprime &quot;Su contraseña generada es&quot;" vertex="1">
+          <mxGeometry height="60" width="246.5" x="108.75" y="3360" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-106" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="FIN" vertex="1">
+          <mxGeometry height="80" width="120" x="172" y="3760" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-111" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-109" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-106">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-114" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-109" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-56">
+          <mxGeometry relative="1" x="0.0002" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="3631" />
+              <mxPoint x="50" y="1845" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-109" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="¿El usuario desea hacer algo más en el programa ?" vertex="1">
+          <mxGeometry height="102" width="201" x="131.5" y="3580" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-112" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="220" y="3690" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-113" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="si" vertex="1">
+          <mxGeometry height="30" width="60" x="60" y="3600" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-119" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-115" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-118" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-121" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-115" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1210" y="2090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-115" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=13;fillColor=#FFF6E0;strokeColor=#E8C36A;fontColor=#1B1F24;strokeWidth=1;" value="¿El usuario ingreso la cuarta opción?" vertex="1">
+          <mxGeometry height="80" width="160" x="965" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-117" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="no" vertex="1">
+          <mxGeometry height="30" width="60" x="890" y="2060" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-118" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#FFF6E0;strokeColor=#E8C36A;fontColor=#1B1F24;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="985" y="2160" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-126" edge="1" parent="1" source="hbMZkl9sNHH2Zytxi0gv-122" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="hbMZkl9sNHH2Zytxi0gv-125" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-122" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3EEFF;" value="El usuario ingreso la opción 5" vertex="1">
+          <mxGeometry height="60" width="120" x="1200" y="2060" as="geometry" />
+        </mxCell>
+        <mxCell id="hbMZkl9sNHH2Zytxi0gv-125" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="1200" y="2160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
